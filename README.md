@@ -3,7 +3,7 @@
 #### Technical Skills: SQL, PowerBI, Microsoft Excel
 
 ## Education						       		
-- MBA (Finance), In Progress	| University of Lagos (_Expected 2027_)	 			        		
+- MBA (Finance), In Progress	| University of Lagos (_Expected 2027_)
 - B.Sc. (Ed.), Political Science | Tai Solarin University of Education
 
 ## Project
